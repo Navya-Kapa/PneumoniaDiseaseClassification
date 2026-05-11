@@ -1,0 +1,7 @@
+penv/
+Lung Disease Dataset/
+Dataset/
+users.db
+svc_pipeline.pkl
+*.h5
+*.keras
